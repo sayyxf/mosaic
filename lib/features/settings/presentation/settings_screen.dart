@@ -65,8 +65,8 @@ class SettingsScreen extends ConsumerWidget {
                       value: prefs.language,
                       underline: const SizedBox.shrink(),
                       items: [
-                        DropdownMenuItem(value: 'en', child: Text(s.english)),
-                        DropdownMenuItem(value: 'ta', child: Text(s.tamil)),
+                        DropdownMenuItem(value: 'en', child: Text(s.englishLabel)),
+                        DropdownMenuItem(value: 'ta', child: Text(s.tamilLabel)),
                       ],
                       onChanged: (v) => updateUserPreferences(
                         db,

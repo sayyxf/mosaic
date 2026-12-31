@@ -123,8 +123,8 @@ class AppStrings {
   String get dark => _t('Dark', 'இருள்');
   String get system => _t('System', 'கணினி');
   String get language => _t('Language', 'மொழி');
-  String get english => 'English';
-  String get tamil => 'தமிழ்';
+  String get englishLabel => 'English';
+  String get tamilLabel => 'தமிழ்';
   String get notificationsGroup => _t('Notifications', 'அறிவிப்புகள்');
   String get taskReminders => _t('Task reminders', 'பணி நினைவூட்டல்கள்');
   String get prayerNotifications => _t('Prayer notifications', 'தொழுகை அறிவிப்புகள்');

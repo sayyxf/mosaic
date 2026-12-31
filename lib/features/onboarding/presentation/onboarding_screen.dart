@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../core/db/app_database.dart';
+import '../../../core/l10n/app_strings.dart';
 import '../../../core/db/database_provider.dart';
 import '../../../core/notifications/notification_service.dart';
 import '../../../core/theme/app_theme.dart';
@@ -128,13 +129,13 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
             Text(s.chooseLanguage),
             const SizedBox(height: 20),
             RadioListTile<String>(
-              title: Text(s.english),
+              title: Text(s.englishLabel),
               value: 'en',
               groupValue: _language,
               onChanged: (v) => setState(() => _language = v ?? 'en'),
             ),
             RadioListTile<String>(
-              title: Text(s.tamil),
+              title: Text(s.tamilLabel),
               value: 'ta',
               groupValue: _language,
               onChanged: (v) => setState(() => _language = v ?? 'ta'),

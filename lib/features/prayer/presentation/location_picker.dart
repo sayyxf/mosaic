@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:geolocator/geolocator.dart';
 
+import '../../../core/db/app_database.dart';
 import '../../../core/db/database_provider.dart';
 import '../../../shared/widgets/common_widgets.dart';
 import '../domain/cities.dart';
