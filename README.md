@@ -189,7 +189,7 @@ Issues and pull requests are welcome.
 
 ## 📄 License
 
-MIT — see [LICENSE](LICENSE). Free to use, modify and.mirror.
+MIT — see [LICENSE](LICENSE). Free to use, modify and distribute.
 
 ---
 
