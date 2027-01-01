@@ -24,7 +24,7 @@ dependencies:
   timezone: ^0.9.4
   intl: any
   geolocator: ^13.0.2
-  file_picker: ^8.1.2
+  file_picker: ^13.6.3
 
 dev_dependencies:
   flutter_test:
@@ -37,7 +37,6 @@ flutter:
   uses-material-design: true
   assets:
     - assets/tones/
-    - assets/data/
   fonts:
     - family: Inter
       fonts:

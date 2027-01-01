@@ -169,11 +169,11 @@ class SettingsScreen extends ConsumerWidget {
                   const SizedBox(height: 8),
                   MosaicCard(
                     onTap: () async {
-                      final result = await FilePicker.platform.pickFiles(
+                      final picked = await FilePicker.pickFile(
                         type: FileType.custom,
                         allowedExtensions: ['json'],
                       );
-                      final path = result?.files.single.path;
+                      final path = picked?.path;
                       if (path == null || !context.mounted) return;
                       final confirmed = await _confirm(
                         context,
